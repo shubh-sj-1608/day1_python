@@ -15,15 +15,18 @@ print(list1)
 tup = (2,3,4,5,6)
 print(type(tup))
 print(tup)
+print(type(tup))
 
 set1 = {2,3,4,5,6,7}
 print(set1)
+print(type(set1))
 
 dict = {
   "name" : "Shubh",
    "age" : 23
         }
 print(dict)
+print(type(dict))
 
 a = 12
 b = 20
